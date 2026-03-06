@@ -2,7 +2,7 @@
 
 A production-ready, fully automated Hackathon Discovery & Notification Platform running $0/month.
 
-Built with **Next.js 14**, **Tailwind CSS**, and **Supabase**.
+Built with **Next.js 14**, **Tailwind CSS**, and **Supabase**...
 
 ## Features
 
