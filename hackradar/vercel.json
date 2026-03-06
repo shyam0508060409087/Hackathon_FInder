@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/hackathons/fetch",
+      "schedule": "0 */6 * * *"
+    }
+  ]
+}
