@@ -78,7 +78,7 @@ The GitHub action will now automatically scrape new hackathons and dispatch noti
 
 ### Vercel Cron
 
-Alternatively, you can delete the `.github` folder and use `vercel.json` if you are on a Vercel Pro plan, or stay within free tier limits. The `vercel.json` is already configured for one cron execution per day.
+Alternatively, you can delete the `.github` folder and use `vercel.json` if you are on a Vercel Pro plan, or stay within free tier limits. The `vercel.json` is already configured for one cron execution per day. 
 
 ## Disclaimer
 
